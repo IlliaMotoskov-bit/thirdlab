@@ -1,0 +1,11 @@
+com\example\traveller\data\DataManager.class
+com\example\traveller\listeners\BiomeListener$1.class
+com\example\traveller\model\BiomeEntry.class
+com\example\traveller\listeners\BiomeListener.class
+com\example\traveller\managers\BiomeManager.class
+com\example\traveller\commands\TravellerCommand.class
+com\example\traveller\listeners\BiomeListener$2.class
+com\example\traveller\model\BiomeReward$Type.class
+com\example\traveller\TravellerPlugin.class
+com\example\traveller\model\PlayerProgress.class
+com\example\traveller\model\BiomeReward.class

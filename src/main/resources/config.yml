@@ -1,0 +1,351 @@
+notify-on-enter: true
+particles-enabled: true
+sounds-enabled: true
+check-interval: 60
+
+biomes:
+  PLAINS:
+    display-name: 'Равнина'
+    icon: GRASS_BLOCK
+    reward:
+      type: ITEM
+      material: WHEAT
+      amount: 16
+    message: 'Вы впервые ступили на Равнину'
+
+  FOREST:
+    display-name: 'Лес'
+    icon: OAK_LOG
+    reward:
+      type: ITEM
+      material: OAK_LOG
+      amount: 32
+    message: 'Добро пожаловать в Лес'
+
+  BIRCH_FOREST:
+    display-name: 'Берёзовый лес'
+    icon: BIRCH_LOG
+    reward:
+      type: ITEM
+      material: BIRCH_LOG
+      amount: 32
+    message: 'Вы вошли в Берёзовый лес'
+
+  DARK_FOREST:
+    display-name: 'Тёмный лес'
+    icon: DARK_OAK_LOG
+    reward:
+      type: ITEM
+      material: GOLDEN_APPLE
+      amount: 1
+    message: 'Вы вошли в Тёмный лес'
+
+  FLOWER_FOREST:
+    display-name: 'Цветочный лес'
+    icon: POPPY
+    reward:
+      type: ITEM
+      material: POPPY
+      amount: 10
+    message: 'Добро пожаловать в Цветочный лес'
+
+  WINDSWEPT_HILLS:
+    display-name: 'Продуваемые холмы'
+    icon: STONE
+    reward:
+      type: ITEM
+      material: IRON_INGOT
+      amount: 8
+    message: 'Вы покорили Продуваемые холмы'
+
+  JAGGED_PEAKS:
+    display-name: 'Зазубренные пики'
+    icon: PACKED_ICE
+    reward:
+      type: ITEM
+      material: DIAMOND
+      amount: 2
+    message: 'Вы вошли в Зазубренные пики'
+
+  FROZEN_PEAKS:
+    display-name: 'Замёрзшие пики'
+    icon: BLUE_ICE
+    reward:
+      type: ITEM
+      material: BLUE_ICE
+      amount: 4
+    message: 'Замёрзшие пики'
+
+  STONY_PEAKS:
+    display-name: 'Каменистые пики'
+    icon: CALCITE
+    reward:
+      type: ITEM
+      material: EMERALD
+      amount: 3
+    message: 'Добро пожаловать в Каменистые пики!'
+
+  MEADOW:
+    display-name: 'Луг'
+    icon: TALL_GRASS
+    reward:
+      type: ITEM
+      material: HONEY_BOTTLE
+      amount: 3
+    message: 'Добро пожаловать на Лугa!.'
+
+  SNOWY_PLAINS:
+    display-name: 'Снежная равнина'
+    icon: SNOW_BLOCK
+    reward:
+      type: ITEM
+      material: SNOW_BLOCK
+      amount: 16
+    message: 'Вы вошли на Снежную равнину!'
+
+  ICE_SPIKES:
+    display-name: 'Ледяные шипы'
+    icon: PACKED_ICE
+    reward:
+      type: ITEM
+      material: PACKED_ICE
+      amount: 8
+    message: 'Вы нашли Ледяные шипы!'
+
+  SNOWY_TAIGA:
+    display-name: 'Снежная тайга'
+    icon: SPRUCE_LOG
+    reward:
+      type: ITEM
+      material: SPRUCE_LOG
+      amount: 32
+    message: 'Добро пожаловать в Снежную тайгу!'
+
+  GROVE:
+    display-name: 'Роща'
+    icon: SPRUCE_SAPLING
+    reward:
+      type: ITEM
+      material: SWEET_BERRIES
+      amount: 16
+    message: 'Вы вошли в Рощу!'
+
+  DESERT:
+    display-name: 'Пустыня'
+    icon: SAND
+    reward:
+      type: ITEM
+      material: CACTUS
+      amount: 8
+    message: 'Вы вошли в Пустыню.'
+
+  SAVANNA:
+    display-name: 'Саванна'
+    icon: ACACIA_LOG
+    reward:
+      type: ITEM
+      material: ACACIA_LOG
+      amount: 32
+    message: 'Добро пожаловать в Саванну!'
+
+  WINDSWEPT_SAVANNA:
+    display-name: 'Продуваемая саванна'
+    icon: ACACIA_LEAVES
+    reward:
+      type: ITEM
+      material: EMERALD
+      amount: 2
+    message: 'Вы вошли в продуваемую саванну!'
+
+  BADLANDS:
+    display-name: 'Бедленды'
+    icon: RED_SAND
+    reward:
+      type: ITEM
+      material: GOLD_INGOT
+      amount: 8
+    message: 'Добро пожаловать в Бедленды!'
+
+  JUNGLE:
+    display-name: 'Джунгли'
+    icon: JUNGLE_LOG
+    reward:
+      type: ITEM
+      material: JUNGLE_LOG
+      amount: 32
+    message: 'Добро пожаловать в Джунгли!'
+
+  SPARSE_JUNGLE:
+    display-name: 'Редкие джунгли'
+    icon: MELON
+    reward:
+      type: ITEM
+      material: MELON
+      amount: 5
+    message: 'Редкие джунгли найдены!'
+
+  BAMBOO_JUNGLE:
+    display-name: 'Джунгли'
+    icon: BAMBOO
+    reward:
+      type: ITEM
+      material: BAMBOO
+      amount: 64
+    message: 'Вы вошли в Бамбуковые джунгли!'
+
+  SWAMP:
+    display-name: 'Болото'
+    icon: LILY_PAD
+    reward:
+      type: ITEM
+      material: SLIME_BALL
+      amount: 8
+    message: 'Вы вошли в Болото!'
+
+  MANGROVE_SWAMP:
+    display-name: 'Мангровое болото'
+    icon: MANGROVE_LOG
+    reward:
+      type: ITEM
+      material: MANGROVE_LOG
+      amount: 32
+    message: 'Добро пожаловать мангровое болото!'
+
+  OCEAN:
+    display-name: 'Океан'
+    icon: WATER_BUCKET
+    reward:
+      type: ITEM
+      material: COD
+      amount: 8
+    message: 'Добро пожаловать в Океан'
+
+  DEEP_OCEAN:
+    display-name: 'Глубокий океан'
+    icon: HEART_OF_THE_SEA
+    reward:
+      type: ITEM
+      material: PRISMARINE_SHARD
+      amount: 8
+    message: 'Вы нырнули в Глубокий океан!'
+
+  WARM_OCEAN:
+    display-name: 'Тёплый океан'
+    icon: TROPICAL_FISH
+    reward:
+      type: ITEM
+      material: TROPICAL_FISH
+      amount: 5
+    message: 'Добро пожаловать в тёплый океан!'
+
+  FROZEN_OCEAN:
+    display-name: 'Замёрзший океан'
+    icon: ICE
+    reward:
+      type: ITEM
+      material: ICE
+      amount: 16
+    message: 'Добро пожаловать в замёрзший океан!'
+
+  MUSHROOM_FIELDS:
+    display-name: 'Грибные поля'
+    icon: RED_MUSHROOM
+    reward:
+      type: ITEM
+      material: MOOSHROOM_SPAWN_EGG
+      amount: 1
+    message: 'Добро пожаловать в Грибные поля!'
+
+  NETHER_WASTES:
+    display-name: 'Пустоши Незера'
+    icon: NETHERRACK
+    reward:
+      type: ITEM
+      material: GOLD_INGOT
+      amount: 5
+    message: 'Добро пожаловать в пустоши Незера!'
+
+  SOUL_SAND_VALLEY:
+    display-name: 'Долина песка душ'
+    icon: SOUL_SAND
+    reward:
+      type: ITEM
+      material: SOUL_SAND
+      amount: 16
+    message: 'Добро пожаловать в долину песков душ'
+
+  CRIMSON_FOREST:
+    display-name: 'Алый лес'
+    icon: CRIMSON_STEM
+    reward:
+      type: ITEM
+      material: CRIMSON_STEM
+      amount: 32
+    message: 'Добро пожаловать в Алый лес!'
+
+  WARPED_FOREST:
+    display-name: 'Искажённый лес'
+    icon: WARPED_STEM
+    reward:
+      type: ITEM
+      material: WARPED_STEM
+      amount: 32
+    message: 'Добро пожаловать в искажённый лес'
+
+  BASALT_DELTAS:
+    display-name: 'Базальтовые дельты'
+    icon: BASALT
+    reward:
+      type: ITEM
+      material: MAGMA_CREAM
+      amount: 8
+    message: 'Добро пожаловать в базальтовые дельты'
+
+  THE_END:
+    display-name: 'Край'
+    icon: END_STONE
+    reward:
+      type: ITEM
+      material: ENDER_PEARL
+      amount: 16
+    message: 'Добро пожаловать в Края!'
+
+  END_HIGHLANDS:
+    display-name: 'Нагорья Края'
+    icon: CHORUS_FRUIT
+    reward:
+      type: ITEM
+      material: CHORUS_FRUIT
+      amount: 16
+    message: 'Добро пожаловать в нагорья Края!'
+
+  END_MIDLANDS:
+    display-name: 'Средина Края'
+    icon: PURPUR_BLOCK
+    reward:
+      type: ITEM
+      material: PURPUR_BLOCK
+      amount: 16
+    message: 'Добро пожаловать в средину Края'
+
+  SMALL_END_ISLANDS:
+    display-name: 'Малые острова Края'
+    icon: END_STONE_BRICKS
+    reward:
+      type: ITEM
+      material: DIAMOND
+      amount: 3
+    message: 'Добро пожаловать в малые острова Края — труднодоступное место!'
+
+messages:
+  progress-header: 'Прогресс путешественника {player}'
+  progress-visited: 'Открыто биомов: {visited}/{total}'
+  progress-percent: 'Прогресс: {percent}'
+  biomes-header: 'Список биомов для исследования:'
+  biome-visited: '{name} посетил биом'
+  biome-not-visited: '{name} не посетил биом:'
+  top-header: 'Топ путешественников:'
+  top-entry: '{pos}. {player} {count} биомов'
+  reload-success: 'Конфигурация перезагружена!'
+  no-permission: 'Недостаточно прав!'
+  all-biomes-done: 'Вы исследовали все биомы! Великий Путешественник!'

@@ -1,0 +1,21 @@
+name: Traveller
+version: 1.0.0
+main: com.example.traveller.TravellerPlugin
+api-version: 1.20
+author: YourName
+description: Исследуй биомы и получай награды за первый вход!
+
+commands:
+  traveller:
+    description: Главная команда плагина Traveller
+    usage: /traveller <progress|top|biomes|reload>
+    aliases: [tr]
+    permission: traveller.use
+
+permissions:
+  traveller.use:
+    description: Базовые команды Traveller
+    default: true
+  traveller.admin:
+    description: Административные команды Traveller
+    default: op
